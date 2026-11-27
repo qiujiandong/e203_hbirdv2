@@ -253,7 +253,7 @@ module tb_top();
 
 	 `ifdef iverilog
             $display("iverlog used");
-	    $dumpfile("tb_top.vcd");
+            $dumpfile("tb_top.fst");
             $dumpvars(0, tb_top);
          `endif
       end

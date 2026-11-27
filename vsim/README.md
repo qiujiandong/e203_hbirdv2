@@ -21,6 +21,9 @@ Check Waveform
 --------------
 make wave SIM=iverilog **or** make wave SIM=vcs
 
+The iVerilog flow writes FST waveforms to `run/<TESTNAME>/tb_top.fst`,
+which are opened directly by GTKWave. After changing RTL or testbench sources,
+run `make install` again to refresh the simulation copies before running tests.
 
 Note:
 -----

@@ -56,7 +56,7 @@ ifeq ($(SIM_TOOL),vcs)
 SIM_EXEC      := ${RUN_DIR}/simv +ntb_random_seed_automatic
 endif
 ifeq ($(SIM_TOOL),iverilog)
-SIM_EXEC      := vvp ${RUN_DIR}/vvp.exec -lxt2	
+SIM_EXEC      := vvp ${RUN_DIR}/vvp.exec -fst
 endif
 
 
@@ -108,7 +108,7 @@ ifeq ($(WAV_TOOL),verdi)
 WAV_FILE      := -ssf ${TEST_RUNDIR}/tb_top.fsdb
 endif
 ifeq ($(WAV_TOOL),gtkwave)
-WAV_FILE      := ${TEST_RUNDIR}/tb_top.vcd
+WAV_FILE      := ${TEST_RUNDIR}/tb_top.fst
 endif
 
 all: run

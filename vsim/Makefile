@@ -19,7 +19,8 @@ all: run_test
 install: 
 	mkdir -p ${SIM_DIR}/install/tb
 	cp ${SIM_DIR}/../tb/*.v ${SIM_DIR}/install/tb -rf
-	cp ${SIM_DIR}/../rtl/${core_name} ${SIM_DIR}/install/rtl -rf
+	mkdir -p ${SIM_DIR}/install/rtl
+	cp ${SIM_DIR}/../rtl/${core_name}/. ${SIM_DIR}/install/rtl -rf
 
 ${RUN_DIR}:
 	mkdir -p ${RUN_DIR}
